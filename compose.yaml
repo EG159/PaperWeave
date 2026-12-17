@@ -1,0 +1,18 @@
+services:
+  paperweave:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATA_DIR: /workspace/data
+    volumes:
+      - paperweave-data:/workspace/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    init: true
+    restart: unless-stopped
+volumes:
+  paperweave-data:

@@ -1,0 +1,17 @@
+.venv
+.build-venv
+.release-venv
+.env
+data
+build
+dist
+rain-campus
+node_modules
+__pycache__
+.pytest_cache
+.git
+runtimes
+*.log
+*.spec
+*.zip
+*.sha256
